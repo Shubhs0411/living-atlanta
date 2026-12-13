@@ -54,8 +54,8 @@ export default defineAdapter({
         id: `marta-rail:${train}`, kind: 'subway', source: 'marta-rail', basis: r.IS_REALTIME === 'false' ? 'scheduled' : 'observed',
         label: line ? `${title(line)} Line` : 'MARTA train', lat, lon, t, expires: now + 90e3,
         props: {
-          route: routes.byName[line] ?? line, routeName: line ? `${title(line)} Line` : undefined, agency: 'MARTA', train, color: COLOR[line],
-          to: r.DESTINATION, dir: DIR[r.DIRECTION ?? ''], stop: stop && Number.isFinite(wait) ? (wait < 45 ? `Arriving at ${stop}` : `${stop} in ${r.WAITING_TIME ?? Math.round(wait / 60) + ' min'}`) : stop,
+          route: routes.byName[line] ?? line, routeName: line ? `${title(line)} Line` : undefined, agency: 'MARTA', train, color: COLOR[line], cars: 6, // the feed does not give the length; MARTA mostly runs six-car trains
+          to: r.DESTINATION, dir: DIR[r.DIRECTION ?? ''], stop: stop && Number.isFinite(wait) ? (wait < 45 || /arriv|board/i.test(r.WAITING_TIME ?? '') ? `Arriving at ${stop}` : `${stop} in ${r.WAITING_TIME ?? Math.round(wait / 60) + ' min'}`) : stop,
         },
       });
     }
