@@ -1,0 +1,349 @@
+{
+  "v": 1,
+  "id": "atlanta",
+  "name": "Atlanta",
+  "title": "Living Atlanta",
+  "region": "Atlanta and the Chattahoochee",
+  "description": "A live 3D Atlanta under a real Georgia sky: MARTA buses on their streets, the planes into Hartsfield-Jackson, and the weather over Peachtree, all from open data.",
+  "tz": "America/New_York",
+  "center": {
+    "lat": 33.76,
+    "lon": -84.39
+  },
+  "bounds": {
+    "south": 33.6071,
+    "west": -84.5737,
+    "north": 33.9129,
+    "east": -84.2063
+  },
+  "air": {
+    "lat": 33.64,
+    "lon": -84.43,
+    "nm": 40
+  },
+  "airport": {
+    "icao": "KATL",
+    "iata": "ATL",
+    "name": "Hartsfield-Jackson Atlanta",
+    "lat": 33.6367,
+    "lon": -84.4281,
+    "groundM": 313,
+    "geoidM": -30,
+    "runways": [
+      [
+        "08L",
+        33.64950180053711,
+        -84.43900299072266,
+        "26R",
+        33.64950180053711,
+        -84.40950012207031
+      ],
+      [
+        "08R",
+        33.64680099,
+        -84.43840027,
+        "26L",
+        33.64680099,
+        -84.40550232
+      ],
+      [
+        "09L",
+        33.634701,
+        -84.447998,
+        "27R",
+        33.634703,
+        -84.407266
+      ],
+      [
+        "09R",
+        33.63180161,
+        -84.44799805,
+        "27L",
+        33.63180161,
+        -84.41840363
+      ],
+      [
+        "10",
+        33.62030029296875,
+        -84.4478988647461,
+        "28",
+        33.62030029296875,
+        -84.41829681396484
+      ]
+    ]
+  },
+  "transit": [
+    {
+      "id": "marta",
+      "name": "MARTA",
+      "vehicles": "https://gtfs-rt.itsmarta.com/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb",
+      "gtfs": "https://www.itsmarta.com/google_transit_feed/google_transit.zip"
+    }
+  ],
+  "view": {
+    "open": {
+      "x": 0,
+      "z": -600,
+      "dist": 5600,
+      "az": 20,
+      "tilt": 30
+    },
+    "openPhone": {
+      "x": 0,
+      "z": -600,
+      "dist": 7200,
+      "az": 20,
+      "tilt": 32
+    }
+  },
+  "places": [
+    [
+      "Downtown and Five Points",
+      {
+        "x": -148,
+        "z": 699,
+        "dist": 2200,
+        "az": 20,
+        "tilt": 34
+      }
+    ],
+    [
+      "Midtown",
+      {
+        "x": 574,
+        "z": -2396,
+        "dist": 2400,
+        "az": 20,
+        "tilt": 32
+      }
+    ],
+    [
+      "Buckhead",
+      {
+        "x": 2057,
+        "z": -9716,
+        "dist": 3000,
+        "az": 20,
+        "tilt": 32
+      }
+    ],
+    [
+      "Georgia Aquarium",
+      {
+        "x": -474,
+        "z": -362,
+        "dist": 900,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "World of Coca-Cola",
+      {
+        "x": -236,
+        "z": -321,
+        "dist": 800,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Centennial Olympic Park",
+      {
+        "x": -320,
+        "z": -16,
+        "dist": 1200,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "College Football Hall of Fame",
+      {
+        "x": -500,
+        "z": -9,
+        "dist": 800,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Center for Civil and Human Rights",
+      {
+        "x": -282,
+        "z": -449,
+        "dist": 800,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Martin Luther King Jr. National Historical Park",
+      {
+        "x": 1512,
+        "z": 310,
+        "dist": 1100,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Atlanta Botanical Garden",
+      {
+        "x": 1554,
+        "z": -3448,
+        "dist": 1100,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "High Museum of Art",
+      {
+        "x": 345,
+        "z": -3277,
+        "dist": 900,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Fox Theatre",
+      {
+        "x": 411,
+        "z": -1402,
+        "dist": 800,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Ponce City Market and the BeltLine",
+      {
+        "x": 2297,
+        "z": -1380,
+        "dist": 1300,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Zoo Atlanta",
+      {
+        "x": 1757,
+        "z": 3039,
+        "dist": 1100,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Mercedes-Benz Stadium",
+      {
+        "x": -1005,
+        "z": 509,
+        "dist": 1200,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Georgia Tech",
+      {
+        "x": -649,
+        "z": -1553,
+        "dist": 1700,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Piedmont Park",
+      {
+        "x": 1501,
+        "z": -2784,
+        "dist": 2000,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Atlanta History Center",
+      {
+        "x": 370,
+        "z": -9071,
+        "dist": 1200,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Truist Park and The Battery",
+      {
+        "x": -7191,
+        "z": -14501,
+        "dist": 1400,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "State Capitol",
+      {
+        "x": 185,
+        "z": 1220,
+        "dist": 1300,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Porsche Experience Center",
+      {
+        "x": -793,
+        "z": 11975,
+        "dist": 1300,
+        "az": 20,
+        "tilt": 36
+      }
+    ],
+    [
+      "Atlanta University Center",
+      {
+        "x": -2131,
+        "z": 1442,
+        "dist": 1600,
+        "az": 20,
+        "tilt": 34
+      }
+    ],
+    [
+      "Hartsfield-Jackson",
+      {
+        "x": -3493,
+        "z": 13233,
+        "dist": 4200,
+        "az": 20,
+        "tilt": 34
+      }
+    ],
+    [
+      "Whole city",
+      {
+        "x": 0,
+        "z": 0,
+        "dist": 37400,
+        "az": 0,
+        "tilt": 50
+      }
+    ]
+  ],
+  "text": {
+    "searchHint": "Search places, routes, flights",
+    "standing": "An independent experiment. Not affiliated with or endorsed by MARTA, the City of Atlanta, Georgia Tech or any data provider. Not for navigation, safety or travel decisions."
+  },
+  "by": {
+    "name": "Shubham Deshmukh",
+    "url": "https://github.com/Shubhs0411"
+  }
+}

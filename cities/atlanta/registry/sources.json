@@ -1,0 +1,50 @@
+[
+ {
+  "id": "transit-marta",
+  "name": "MARTA buses",
+  "provider": "Metropolitan Atlanta Rapid Transit Authority (MARTA)",
+  "category": "transit",
+  "docs": "https://www.itsmarta.com/app-developer-resources.aspx",
+  "endpoint": "https://gtfs-rt.itsmarta.com/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb",
+  "dataType": "GTFS-realtime vehicle positions",
+  "coverage": "Fulton, DeKalb and Clayton counties",
+  "auth": "none",
+  "pricing": "free",
+  "rateLimit": "not published; polled every 15 s",
+  "updateFrequency": "seconds",
+  "observedLatency": null,
+  "license": "MARTA app developer terms (as reported from the provider's page; re-read before going public)",
+  "class": "live",
+  "status": "integrated",
+  "tested": {
+   "at": "2026-12-13",
+   "result": "HTTP 200, 12 kB of protobuf, no key; static GTFS zip 24 MB"
+  },
+  "limitations": "The keyless feed carries buses only; trains come from marta-rail, which needs a free key.",
+  "adapter": "server/src/adapters/transit/gtfs-rt.ts"
+ },
+ {
+  "id": "marta-rail",
+  "name": "MARTA trains",
+  "provider": "Metropolitan Atlanta Rapid Transit Authority (MARTA)",
+  "category": "transit",
+  "docs": "https://www.itsmarta.com/app-developer-resources.aspx",
+  "endpoint": "https://developerservices.itsmarta.com/mcsmrail/itsmarta/railrealtimearrivals/developerservices/traindata",
+  "dataType": "JSON, next arrival of each train at each station, with the train's position",
+  "coverage": "MARTA Red, Gold, Blue and Green lines",
+  "auth": "free key (MARTA_API_KEY)",
+  "pricing": "free",
+  "rateLimit": "not published; polled every 20 s",
+  "updateFrequency": "seconds",
+  "observedLatency": null,
+  "license": "MARTA app developer terms (re-read before going public)",
+  "class": "live",
+  "status": "integrated",
+  "tested": {
+   "at": "2026-12-13",
+   "result": "probe ok against the live service: 12 trains with positions, newest report 8 s old"
+  },
+  "limitations": "Positions are as MARTA reports them; a train between reports holds its last place.",
+  "adapter": "cities/atlanta/adapters/transit/marta-rail.ts"
+ }
+]

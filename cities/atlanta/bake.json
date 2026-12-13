@@ -1,0 +1,17 @@
+{
+  "osm": "https://download.geofabrik.de/north-america/us/georgia/georgia-latest.osm.pbf",
+  "gtfs": [
+    "https://www.itsmarta.com/google_transit_feed/google_transit.zip"
+  ],
+  "landmarks": [
+    ["^Bank of America Plaza$", "modern", 0],
+    ["Westin Peachtree Plaza", "glass", 0],
+    ["^One Atlantic Center$", "stone", 0],
+    ["Georgia State Capitol", "civic", 0],
+    ["^Tech Tower$|Lettie Pate Whitehead Evans", "brick", 0],
+    ["Fox Theatre", "brick", 0],
+    ["Mercedes-Benz Stadium", "structure", 9],
+    ["State Farm Arena", "modern", 0],
+    ["Ponce City Market", "brick", 0]
+  ]
+}

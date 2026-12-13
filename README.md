@@ -1,3 +1,37 @@
+# Living Atlanta
+
+**A live 3D Atlanta under a real Georgia sky.** MARTA buses move on their streets, planes come in to Hartsfield-Jackson, and
+the weather, sun and moon are the real ones overhead. Fly down over Georgia Tech and the Tech Tower lights up in old gold and
+navy while "Ramblin' Wreck" plays.
+
+By [Shubham Deshmukh](https://github.com/Shubhs0411). Built on [Living Boston](https://github.com/RealMithrandir/living-boston)
+by Philip Anderson, and part of [Living World](https://world.pja.fyi). Not affiliated with or endorsed by MARTA, the City of
+Atlanta, Georgia Tech or any data provider. Not for navigation.
+
+```sh
+git clone https://github.com/Shubhs0411/living-atlanta && cd living-atlanta
+npm install
+CITY=atlanta npm run bake   # about 15 minutes; needs uv
+CITY=atlanta npm run dev    # http://localhost:5173
+```
+
+| Path | What it is |
+|---|---|
+| `cities/atlanta/city.json` | Centre, bounds, Hartsfield-Jackson and its five runways, MARTA, saved places |
+| `cities/atlanta/bake.json` | Georgia OpenStreetMap extract, MARTA GTFS, landmark materials |
+| `cities/atlanta/web.ts` | Music spots: "Ramblin' Wreck" at Georgia Tech, the Avengers theme at the Porsche Experience Center, fireworks and Sousa at Centennial Olympic Park |
+| `cities/atlanta/registry/` | The record for each Atlanta feed |
+
+Each song streams from its official YouTube upload in a small player, so no audio ships in this repo. Sound starts after your
+first click, and the pill at the top has a mute button.
+
+Without keys: MARTA buses, aircraft, weather, sky, earthquakes and wildlife. MARTA trains need a free key from MARTA's developer
+portal: put `MARTA_API_KEY=...` in `.env`, check it with `CITY=atlanta npm run probe -- '^marta-rail$'`, then restart.
+
+The rest of this file is Living Boston's own README, kept from upstream.
+
+---
+
 # Living Boston
 
 **A miniature Boston that runs on the real city's data.** Trains, buses, ships and planes move where they really are.
