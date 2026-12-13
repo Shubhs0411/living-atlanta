@@ -1,32 +1,55 @@
 # Living Atlanta
 
-**A live 3D Atlanta under a real Georgia sky.** MARTA buses move on their streets, planes come in to Hartsfield-Jackson, and
-the weather, sun and moon are the real ones overhead. Fly down over Georgia Tech and the Tech Tower lights up in old gold and
-navy while "Ramblin' Wreck" plays.
+**A live 3D Atlanta under a real Georgia sky.** MARTA trains and buses move where they really are, planes land at
+Hartsfield-Jackson, and the weather, sun and moon are the real ones overhead. Fly over Georgia Tech and "Ramblin' Wreck"
+plays; fly over Centennial Olympic Park and the fireworks go up.
 
 By [Shubham Deshmukh](https://github.com/Shubhs0411). Built on [Living Boston](https://github.com/RealMithrandir/living-boston)
 by Philip Anderson, and part of [Living World](https://world.pja.fyi). Not affiliated with or endorsed by MARTA, the City of
 Atlanta, Georgia Tech or any data provider. Not for navigation.
 
+![Living Atlanta: a live MARTA train, fireworks over Centennial Olympic Park, Georgia Tech](docs/media/atlanta/living-atlanta.gif)
+
+**[Watch the full one-minute flyover (MP4)](docs/media/atlanta/living-atlanta.mp4)**: downtown, a live Blue Line train,
+Hartsfield-Jackson, fireworks over Centennial Olympic Park and Georgia Tech.
+
+## What's in it
+
+| | |
+|---|---|
+| ![Downtown and Midtown Atlanta](docs/media/atlanta/overview.jpg) | ![A live six-car MARTA Blue Line train](docs/media/atlanta/train.jpg) |
+| **Downtown and Midtown**, with 24 saved places: the Georgia Aquarium, World of Coca-Cola, Centennial Olympic Park, the Fox Theatre, Ponce City Market, Piedmont Park and more | **MARTA trains**, live from MARTA's rail API, on the Red, Gold, Blue and Green lines in their own colors. **MARTA buses** live from GTFS-realtime |
+| ![Planes at Hartsfield-Jackson](docs/media/atlanta/airport.jpg) | ![Fireworks over Centennial Olympic Park](docs/media/atlanta/fireworks.jpg) |
+| **Hartsfield-Jackson**, the world's busiest airport, with its five runways and the real planes on them | **Music spots**: fireworks and "The Stars and Stripes Forever" at Centennial Olympic Park, "Ramblin' Wreck" at Georgia Tech, the Avengers theme at the Porsche Experience Center |
+
+![Georgia Tech, with Ramblin' Wreck playing](docs/media/atlanta/georgia-tech.jpg)
+
+Each song streams from its official YouTube upload in a small player, so no audio ships in this repo. Sound starts after your
+first click, and the pill at the top has a mute button.
+
+## Run it
+
 ```sh
 git clone https://github.com/Shubhs0411/living-atlanta && cd living-atlanta
 npm install
-CITY=atlanta npm run bake   # about 15 minutes; needs uv
-CITY=atlanta npm run dev    # http://localhost:5173
+CITY=atlanta sh tools/get-city.sh   # downloads the baked map (94 MB) from this repo's releases
+CITY=atlanta npm run dev            # http://localhost:5173
 ```
+
+To build the map yourself instead: `CITY=atlanta npm run bake` (about 15 minutes; needs uv).
+
+Without keys: MARTA buses, aircraft, weather, sky, earthquakes and wildlife. MARTA trains need a free key from
+[MARTA's developer portal](https://www.itsmarta.com/app-developer-resources.aspx): put `MARTA_API_KEY=...` in `.env`, check it with
+`CITY=atlanta npm run probe -- '^marta-rail$'`, then restart.
 
 | Path | What it is |
 |---|---|
 | `cities/atlanta/city.json` | Centre, bounds, Hartsfield-Jackson and its five runways, MARTA, saved places |
 | `cities/atlanta/bake.json` | Georgia OpenStreetMap extract, MARTA GTFS, landmark materials |
-| `cities/atlanta/web.ts` | Music spots: "Ramblin' Wreck" at Georgia Tech, the Avengers theme at the Porsche Experience Center, fireworks and Sousa at Centennial Olympic Park |
+| `cities/atlanta/adapters/transit/marta-rail.ts` | Live MARTA trains from the rail realtime API |
+| `cities/atlanta/web.ts` | The music spots |
 | `cities/atlanta/registry/` | The record for each Atlanta feed |
-
-Each song streams from its official YouTube upload in a small player, so no audio ships in this repo. Sound starts after your
-first click, and the pill at the top has a mute button.
-
-Without keys: MARTA buses, aircraft, weather, sky, earthquakes and wildlife. MARTA trains need a free key from MARTA's developer
-portal: put `MARTA_API_KEY=...` in `.env`, check it with `CITY=atlanta npm run probe -- '^marta-rail$'`, then restart.
+| `cities/atlanta/tiles.env` | Where the baked map is published |
 
 The rest of this file is Living Boston's own README, kept from upstream.
 
